@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web3 & 加密货币进阶投资 · 学习笔记</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="theme-crypto">
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a class="home" href="#top">🪙 加密进阶</a>
+    <a href="#start">起点</a>
+    <a href="#ch1">区块链原理</a>
+    <a href="#ch2">代币经济学</a>
+    <a href="#ch3">DeFi 深潜</a>
+    <a href="#ch4">链上分析</a>
+    <a href="#ch5">多链/L2</a>
+    <a href="#ch6">前沿叙事</a>
+    <a href="#ch7">安全风控</a>
+    <a href="#ch8">投资组合</a>
+    <a href="#ch9">30天路线</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <span class="eyebrow">Web3 · DeFi · On-chain</span>
+    <h1>Web3 & 加密货币进阶投资</h1>
+    <p class="sub">从链上操作到 DeFi 投资的系统性进阶路线 · 重点覆盖 DeFi + 链上分析</p>
+    <div class="meta">个人学习笔记库 · 持续更新中 · 本文档不构成任何投资建议</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- 进度总览 -->
+  <section class="overview">
+    <div class="donut">
+      <svg width="160" height="160" viewBox="0 0 160 160">
+        <circle cx="80" cy="80" r="68" fill="none" stroke="#eef1f6" stroke-width="16"/>
+        <circle cx="80" cy="80" r="68" fill="none" stroke="var(--accent)" stroke-width="16"
+                stroke-linecap="round" stroke-dasharray="427" stroke-dashoffset="427"/>
+      </svg>
+      <div class="center"><span class="pct">0%</span><span class="lbl">总进度</span></div>
+    </div>
+    <div class="overview-stats">
+      <div class="stat"><div class="num">9</div><div class="cap">总章节</div></div>
+      <div class="stat"><div class="num">0</div><div class="cap">已完成</div></div>
+      <div class="stat"><div class="num">0</div><div class="cap">学习笔记</div></div>
+    </div>
+  </section>
+
+  <div class="legend">
+    <span><i class="dot done"></i> 已掌握</span>
+    <span><i class="dot doing"></i> 学习中</span>
+    <span><i class="dot todo"></i> 待学习</span>
+    <span style="margin-left:auto;color:var(--ink-faint)">💡 每学完一节，我会把笔记追加到对应章节的「学习笔记」区</span>
+  </div>
+
+  <!-- ===== 起点 ===== -->
+  <section id="start">
+    <div class="section-head"><div class="ch-no">◎</div><h2>你的起点 · 测评结果与学习路径</h2></div>
+    <table class="data">
+      <tr><th style="width:120px">维度</th><th>内容</th></tr>
+      <tr><td><b style="color:#15915a">已掌握</b></td><td>钱包操作、链上转账、Gas 费概念</td></tr>
+      <tr><td><b style="color:#b9760a">待补课</b></td><td>共识机制、智能合约、无常损失、代币经济学 —— 全部空白</td></tr>
+      <tr><td><b style="color:var(--accent-deep)">首要目标</b></td><td>DeFi 投资（借贷、DEX、收益耕作）</td></tr>
+      <tr><td><b style="color:var(--accent-deep)">次要目标</b></td><td>链上数据分析 → 新叙事捕捉 → 安全风控</td></tr>
+    </table>
+    <div class="callout warn"><span class="ttl">⚠ 定位</span> 你目前处于「<strong>会开车但不懂交规</strong>」的阶段。直接冲 DeFi 池子，大概率被无常损失和合约漏洞吃掉本金。请从第一章开始，<strong>别跳</strong>。</div>
+  </section>
+
+  <!-- ===== 第一章 ===== -->
+  <section id="ch1">
+    <div class="section-head"><div class="ch-no">1</div><h2>补课：区块链核心原理</h2><span class="status todo">待学习</span></div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">1.1</span> 共识机制</h3>
+        <ul><li>PoW(比特币挖矿)、PoS(以太坊质押)</li>
+        <li>DPoS/PoA/PoH 变体：Solana PoH、EOS DPoS</li>
+        <li><b>不可能三角</b>：速度/安全/去中心化的权衡</li></ul></div>
+      <div class="card"><h3><span class="tag">1.2</span> 智能合约与 EVM</h3>
+        <ul><li>智能合约=自动执行的链上程序</li>
+        <li>EVM 为何是 DeFi 的运行底座</li>
+        <li>Solidity 读懂即可；<b>approve/revoke</b> 的含义与风险</li></ul></div>
+      <div class="card"><h3><span class="tag">1.3</span> 代币标准与资产类型</h3>
+        <ul><li>ERC-20 / 721(NFT) / 1155 / <b>4626(金库标准)</b></li>
+        <li>Wrapped 资产：WETH、WBTC</li>
+        <li>稳定币三类：法币抵押/超额抵押/算法</li></ul></div>
+      <div class="card"><h3><span class="tag">1.4</span> Gas 机制深入</h3>
+        <ul><li>EIP-1559：Base Fee + Priority Fee</li>
+        <li>Gas Limit vs Price：为何失败还扣费</li>
+        <li>各链 Gas 对比；优化技巧</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记 —— 学完本章后告诉我，我会整理到这里。</p></div>
+  </section>
+
+  <!-- ===== 第二章 ===== -->
+  <section id="ch2">
+    <div class="section-head"><div class="ch-no">2</div><h2>代币经济学：读懂项目的「印钞逻辑」</h2><span class="status todo">待学习</span></div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">2.1</span> 供给端分析</h3>
+        <ul><li>总量模型：固定(BTC 2100万)/通胀/通缩</li>
+        <li>代币分配：团队/投资人/社区/生态</li>
+        <li><b>解锁时间表</b>：悬崖 vs 线性；查 TokenUnlocks.app</li>
+        <li>通缩机制：销毁/回购/费用再分配</li></ul></div>
+      <div class="card"><h3><span class="tag">2.2</span> 需求端分析</h3>
+        <ul><li>治理价值、实用价值、价值捕获机制</li>
+        <li><b>veToken 模型</b>：veCRV 贿选(Curve Wars)</li></ul></div>
+      <div class="card"><h3><span class="tag">2.3</span> 估值框架</h3>
+        <ul><li>P/F(价格/费用比)、TVL 含金量</li>
+        <li><b>FDV vs 流通市值</b>：为何看 FDV 更重要</li>
+        <li>代币速率(Velocity)、同赛道可比分析</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第三章 ===== -->
+  <section id="ch3">
+    <div class="section-head"><div class="ch-no">3</div><h2>DeFi 深潜：你最想学的部分</h2><span class="status doing">首要目标</span></div>
+    <div class="callout"><span class="ttl">🎯</span> 这是你的<b>首要学习目标</b>，但请确保第一、二章已经读完再来。</div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">3.1</span> 去中心化交易所(DEX)</h3>
+        <ul><li>AMM 原理：恒定乘积 <b>x·y=k</b></li>
+        <li>Uniswap V3/V4 集中流动性、价格区间</li>
+        <li>滑点 vs 价格影响；<b>三明治攻击</b>(MEV)</li>
+        <li>聚合器 1inch/Jupiter；订单簿 DEX dYdX/Hyperliquid</li></ul></div>
+      <div class="card"><h3><span class="tag">3.2</span> 无常损失 ⚠</h3>
+        <ul><li><b>DeFi 亏钱头号原因</b>，务必搞懂</li>
+        <li>偏离 2x≈损失 5.7%，5x≈25.5%</li>
+        <li>V3 集中流动性下被放大</li>
+        <li>手续费 &gt; 无常损失才划算；用 Revert.finance 算</li></ul></div>
+      <div class="card"><h3><span class="tag">3.3</span> 借贷协议</h3>
+        <ul><li>超额抵押：Aave、Compound</li>
+        <li><b>健康因子</b>与清算机制；利率模型</li>
+        <li>闪电贷、循环借贷(Looping)杠杆</li>
+        <li>RWA 借贷：Maple、Goldfinch</li></ul></div>
+      <div class="card"><h3><span class="tag">3.4</span> 收益耕作</h3>
+        <ul><li>流动性挖矿、收益聚合器 Yearn/Beefy</li>
+        <li><b>真实收益 vs 补贴收益</b>；APR vs APY</li>
+        <li>质押/流动性质押(Lido)、再质押(EigenLayer)、积分经济</li></ul></div>
+      <div class="card"><h3><span class="tag">3.5</span> 稳定币与策略</h3>
+        <ul><li>USDT/USDC/DAI 对比；<b>UST 脱锚复盘</b></li>
+        <li>收益策略：Curve 3pool、借贷、RWA 国债</li></ul></div>
+      <div class="card"><h3><span class="tag">3.6</span> 衍生品与结构化</h3>
+        <ul><li>链上永续：资金费率套利</li>
+        <li>期权 Opyn/Lyra；结构化金库</li>
+        <li>预测市场 Polymarket</li></ul></div>
+    </div>
+    <div class="callout warn"><span class="ttl">⚠ 务必搞懂</span> <strong>无常损失</strong>是你测评中的空白项，也是 DeFi 亏钱的头号原因。提供流动性前先算清「手续费收入是否能覆盖无常损失」。</div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第四章 ===== -->
+  <section id="ch4">
+    <div class="section-head"><div class="ch-no">4</div><h2>链上数据分析与交易策略</h2><span class="status todo">待学习</span></div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">4.1</span> 链上数据工具</h3>
+        <ul><li>区块浏览器 Etherscan/Solscan</li>
+        <li>Dune(SQL)、DeFiLlama(TVL/收入)</li>
+        <li>Nansen/Arkham(巨鲸)、Token Terminal、Glassnode</li></ul></div>
+      <div class="card"><h3><span class="tag">4.2</span> 聪明钱追踪</h3>
+        <ul><li>识别巨鲸：大额转入交易所=潜在抛压</li>
+        <li>跟踪 VC 钱包解锁出货、DEX 大单</li>
+        <li>稳定币 CEX↔DeFi 流动</li></ul></div>
+      <div class="card"><h3><span class="tag">4.3</span> 链上交易策略</h3>
+        <ul><li>资金费率套利(多现货+空永续)、跨所价差</li>
+        <li>清算狙击、空投猎人(反女巫)</li>
+        <li><b>MEV</b>：抢跑/三明治；用 Flashbots Protect 保护</li></ul></div>
+    </div>
+    <div class="callout"><span class="ttl">💡</span> 聪明钱也会亏钱。不要盲目跟单，要理解他们的逻辑。</div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第五章 ===== -->
+  <section id="ch5">
+    <div class="section-head"><div class="ch-no">5</div><h2>多链生态与 Layer 2</h2><span class="status todo">待学习</span></div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">5.1</span> 主流公链对比</h3>
+        <ul><li>以太坊(安全但贵)、Solana(快但宕机)</li>
+        <li>BSC、Avalanche/Polygon/Cosmos</li>
+        <li>新兴：Sui/Aptos(Move)、Monad</li></ul></div>
+      <div class="card"><h3><span class="tag">5.2</span> Layer 2 生态 (2026 重点)</h3>
+        <ul><li>Optimistic Rollup：Optimism/Arbitrum</li>
+        <li>ZK Rollup：zkSync/StarkNet/Scroll</li>
+        <li>OP vs ZK 之争；EIP-4844 降本；流动性碎片化</li></ul></div>
+      <div class="card"><h3><span class="tag">5.3</span> 跨链桥与互操作性</h3>
+        <ul><li>原理：锁定-铸造 vs 流动性网络</li>
+        <li>安全事件：Ronin(6亿)、Wormhole(3.2亿)</li>
+        <li>优先官方桥、分批、核对地址；LayerZero/CCIP</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第六章 ===== -->
+  <section id="ch6">
+    <div class="section-head"><div class="ch-no">6</div><h2>2026 前沿叙事与投资主题</h2><span class="status todo">待学习</span></div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">6.1</span> RWA 真实世界资产</h3>
+        <ul><li>代币化国债：Ondo、Backed("链上余额宝")</li>
+        <li>私人信贷：Maple、Centrifuge；贝莱德 BUIDL</li>
+        <li>规模超 250 亿美元；法律/所有权风险</li></ul></div>
+      <div class="card"><h3><span class="tag">6.2</span> AI + Crypto</h3>
+        <ul><li>AI Agent + 链上支付；去中心化推理 Bittensor/Ritual</li>
+        <li>2025 VC 约 40% 投向 AI+Crypto</li>
+        <li><b>泡沫警告</b>：多数只是蹭叙事</li></ul></div>
+      <div class="card"><h3><span class="tag">6.3</span> DePIN</h3>
+        <ul><li>代币激励贡献物理资源(带宽/算力/存储)</li>
+        <li>Helium、Filecoin、Render</li>
+        <li>飞轮效应；<b>看实际使用量而非币价</b></li></ul></div>
+      <div class="card"><h3><span class="tag">6.4</span> 账户抽象 ERC-4337</h3>
+        <ul><li>社交恢复、Gas 代付、批量交易</li>
+        <li>意图(Intents)架构</li>
+        <li>降低门槛=更大用户基数=更高协议价值</li></ul></div>
+      <div class="card"><h3><span class="tag">6.5</span> 监管与合规</h3>
+        <ul><li>欧盟 MiCA；美国拥抱受监管稳定币</li>
+        <li>合规 DeFi：KYC 白名单池</li>
+        <li>监管清晰=机构入场，但部分项目被淘汰</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第七章 ===== -->
+  <section id="ch7">
+    <div class="section-head"><div class="ch-no">7</div><h2>安全与风控：保命指南</h2><span class="status todo">待学习</span></div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">7.1</span> 钱包安全</h3>
+        <ul><li>硬件(Ledger/Trezor) vs 软件(MetaMask)</li>
+        <li><b>助记词永不截图/上云/告诉任何人</b></li>
+        <li>多签钱包；热/冷钱包资金分离</li></ul></div>
+      <div class="card"><h3><span class="tag">7.2</span> 常见攻击与防范</h3>
+        <ul><li>钓鱼网站(查 URL)、恶意授权(Revoke.cash)</li>
+        <li>粉尘攻击、社工(假客服)</li>
+        <li>地址投毒：核对首尾</li></ul></div>
+      <div class="card"><h3><span class="tag">7.3</span> 合约风险评估</h3>
+        <ul><li>查审计：CertiK/Trail of Bits/OpenZeppelin</li>
+        <li>审计≠绝对安全；Rugpull 信号</li>
+        <li>时间锁;保险协议 Nexus Mutual</li></ul></div>
+      <div class="card"><h3><span class="tag">7.4</span> 操作安全清单</h3>
+        <ul><li>1.收藏夹进入,不点广告链接</li>
+        <li>2.官方渠道核对合约地址</li>
+        <li>3.授权设「刚好够用」非无限</li>
+        <li>4.大额先小额测试 5.新协议只用亏得起的钱</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第八章 ===== -->
+  <section id="ch8">
+    <div class="section-head"><div class="ch-no">8</div><h2>投资组合与风险管理</h2><span class="status todo">待学习</span></div>
+
+    <h3 style="margin:8px 0 4px;font-size:16px">8.1 资产配置框架</h3>
+    <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+      <div class="card" style="text-align:center"><h3 style="justify-content:center">核心</h3><div style="font-size:24px;font-weight:800;color:var(--accent)">60-70%</div><p style="font-size:12px;color:var(--ink-soft);margin:6px 0 0">BTC、ETH<br>周期验证资产</p></div>
+      <div class="card" style="text-align:center"><h3 style="justify-content:center">成长</h3><div style="font-size:24px;font-weight:800;color:var(--accent)">20-30%</div><p style="font-size:12px;color:var(--ink-soft);margin:6px 0 0">L1/L2、DeFi 蓝筹</p></div>
+      <div class="card" style="text-align:center"><h3 style="justify-content:center">投机</h3><div style="font-size:24px;font-weight:800;color:var(--accent)">5-10%</div><p style="font-size:12px;color:var(--ink-soft);margin:6px 0 0">新叙事、Meme<br>亏得起的钱</p></div>
+      <div class="card" style="text-align:center"><h3 style="justify-content:center">稳定币</h3><div style="font-size:24px;font-weight:800;color:var(--accent)">≥20%</div><p style="font-size:12px;color:var(--ink-soft);margin:6px 0 0">现金等价物<br>等待机会</p></div>
+    </div>
+
+    <h3 style="margin:24px 0 4px;font-size:16px">8.2 DeFi 收益的风险分级</h3>
+    <table class="data">
+      <tr><th>风险级别</th><th>年化参考</th><th>典型来源</th></tr>
+      <tr><td><span class="risk-bar" style="width:24px;background:#21c17a"></span> 低风险</td><td><b>3-8%</b></td><td>稳定币借贷、国债代币化</td></tr>
+      <tr><td><span class="risk-bar" style="width:48px;background:#a8cf3a"></span> 中风险</td><td><b>8-20%</b></td><td>蓝筹代币质押、主流 LP 池</td></tr>
+      <tr><td><span class="risk-bar" style="width:72px;background:#f5a623"></span> 高风险</td><td><b>20-50%</b></td><td>新协议流动性挖矿、杠杆策略</td></tr>
+      <tr><td><span class="risk-bar" style="width:96px;background:#e63950"></span> 极高风险</td><td><b>50%+</b></td><td>Meme 币 LP、未审计协议</td></tr>
+    </table>
+    <div class="callout warn"><span class="ttl">⚠</span> 年化超过 <strong>20%</strong> 的任何东西，先问自己：「<strong>收益从哪来？</strong>」如果答不上来，你就是收益来源。</div>
+
+    <h3 style="margin:24px 0 4px;font-size:16px">8.3 周期意识</h3>
+    <div class="cards">
+      <div class="card"><ul><li>比特币减半周期与牛熊转换</li>
+      <li>恐惧贪婪指数(Fear &amp; Greed)</li>
+      <li>链上顶底信号：MVRV、NUPL、交易所余额</li></ul></div>
+      <div class="card"><ul><li>DeFi 的 TVL 周期：牛市膨胀、熊市蒸发</li>
+      <li><b>熊市存活</b>：降杠杆、增稳定币、持续学习</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第九章 ===== -->
+  <section id="ch9">
+    <div class="section-head"><div class="ch-no">9</div><h2>实操路线图：30 天上手计划</h2><span class="status todo">待执行</span></div>
+    <div class="timeline">
+      <div class="tl-item"><span class="wk">第 1 周</span><h4>补课</h4>
+        <ul><li>通读第一、二章；Etherscan 读 10 笔真实交易</li><li>注册 DeFiLlama 浏览 TVL 前 20；小额(&lt;$100)在 L2 练 swap</li></ul></div>
+      <div class="tl-item"><span class="wk">第 2 周</span><h4>DeFi 入门实操</h4>
+        <ul><li>Aave(Arbitrum)存 USDC 体验借贷；Uniswap V3 稳定币对提供流动性</li><li>用 Zapper/DeBank 看收益；Revoke.cash 清理授权</li></ul></div>
+      <div class="tl-item"><span class="wk">第 3 周</span><h4>链上分析</h4>
+        <ul><li>Dune 跑 3 个预建查询；Nansen/Arkham 追 2-3 个巨鲸</li><li>对比 3 个同赛道协议 P/F、TVL、收入；订阅 The Block/Bankless</li></ul></div>
+      <div class="tl-item"><span class="wk">第 4 周</span><h4>进阶与复盘</h4>
+        <ul><li>跨链(Arbitrum→Optimism)；研究一个 RWA/AI 项目写投资论文</li><li>完整安全审查；复盘盈亏写交易日记</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 核心原则 ===== -->
+  <section id="rules">
+    <div class="section-head"><div class="ch-no">★</div><h2>六条核心原则</h2></div>
+    <div class="principles">
+      <div class="principle"><div class="pn">01</div><div><h4>Not Your Keys, Not Your Coins</h4><p>不是你的私钥就不是你的币，交易所会跑路(FTX)。</p></div></div>
+      <div class="principle"><div class="pn">02</div><div><h4>DYOR 自己研究</h4><p>别因别人喊「抄底」就冲，自己研究自己决策。</p></div></div>
+      <div class="principle"><div class="pn">03</div><div><h4>只投亏得起的钱</h4><p>加密市场可一天跌 50%，用存款 all in 是赌博。</p></div></div>
+      <div class="principle"><div class="pn">04</div><div><h4>收益来源不明 = 你就是收益</h4><p>说不清高收益从哪来，你大概率是被收割的。</p></div></div>
+      <div class="principle"><div class="pn">05</div><div><h4>安全第一，收益第二</h4><p>丢私钥或被钓鱼，收益率再高也是零。</p></div></div>
+      <div class="principle"><div class="pn">06</div><div><h4>熊市学习，牛市收获</h4><p>周期是确定的，知识储备决定你能抓住多少。</p></div></div>
+    </div>
+    <div class="disclaimer">⚠ 本文档仅供个人学习参考，不构成任何投资建议。加密货币投资风险极高，请务必在充分理解风险后再决策。</div>
+  </section>
+
+  <div class="foot">🪙 Web3 & 加密货币进阶投资学习笔记 · 收录于「个人系统搭建 / 2-投资」<br>每次学习后由 Claude 持续追加内容</div>
+
+</div>
+</body>
+</html>

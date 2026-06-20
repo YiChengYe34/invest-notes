@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美股进阶投资 · 学习笔记</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="theme-stock">
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a class="home" href="#top">📈 美股进阶</a>
+    <a href="#ch1">基础框架</a>
+    <a href="#ch2">证券品种</a>
+    <a href="#ch3">衍生品</a>
+    <a href="#ch4">基本面</a>
+    <a href="#ch5">技术分析</a>
+    <a href="#ch6">宏观周期</a>
+    <a href="#ch7">风险心理</a>
+    <a href="#ch8">进阶策略</a>
+    <a href="#ch9">特殊主题</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <span class="eyebrow">US Equity · Advanced</span>
+    <h1>美股进阶投资</h1>
+    <p class="sub">从「买卖股票」到真正理解市场 · 系统性进阶路线图</p>
+    <div class="meta">个人学习笔记库 · 持续更新中 · 本文档不构成任何投资建议</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- 进度总览 -->
+  <section class="overview">
+    <div class="donut">
+      <svg width="160" height="160" viewBox="0 0 160 160">
+        <circle cx="80" cy="80" r="68" fill="none" stroke="#eef1f6" stroke-width="16"/>
+        <!-- 进度环: 周长≈427, 0% 已学 -->
+        <circle cx="80" cy="80" r="68" fill="none" stroke="var(--accent)" stroke-width="16"
+                stroke-linecap="round" stroke-dasharray="427" stroke-dashoffset="411"/>
+      </svg>
+      <div class="center"><span class="pct">4%</span><span class="lbl">总进度</span></div>
+    </div>
+    <div class="overview-stats">
+      <div class="stat"><div class="num">9</div><div class="cap">总章节</div></div>
+      <div class="stat"><div class="num">0</div><div class="cap">已完成</div></div>
+      <div class="stat"><div class="num">1</div><div class="cap">学习笔记</div></div>
+    </div>
+  </section>
+
+  <div class="legend">
+    <span><i class="dot done"></i> 已掌握</span>
+    <span><i class="dot doing"></i> 学习中</span>
+    <span><i class="dot todo"></i> 待学习</span>
+    <span style="margin-left:auto;color:var(--ink-faint)">💡 每学完一节，我会把笔记追加到对应章节的「学习笔记」区</span>
+  </div>
+
+  <!-- ===== 第一章 ===== -->
+  <section id="ch1">
+    <div class="section-head">
+      <div class="ch-no">1</div><h2>基础框架：先把地基打牢</h2>
+      <span class="status doing">学习中</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">1.1</span> 美股市场结构</h3>
+        <ul><li>主要交易所：<b>NYSE / NASDAQ / AMEX</b> 的区别与上市标准</li>
+        <li>盘前(Pre-market)、盘中、盘后(After-hours)交易</li>
+        <li>做市商(Market Maker)机制与订单簿(Order Book)</li>
+        <li>暗池(Dark Pool)交易与机构大单执行</li></ul></div>
+      <div class="card"><h3><span class="tag">1.2</span> 账户与税务</h3>
+        <ul><li>开户路径：国际券商(IBKR/嘉信) vs 港美股券商</li>
+        <li><b>W-8BEN</b> 表格与预扣税：股息被扣 30% 的处理</li>
+        <li>资本利得税对非美居民的影响</li>
+        <li>融资融券账户(Margin) vs 现金账户</li></ul></div>
+      <div class="card"><h3><span class="tag">1.3</span> 关键指标入门</h3>
+        <ul><li>P/E、P/S、P/B、EV/EBITDA</li>
+        <li>ROE(净资产收益率)、ROA(资产收益率)</li>
+        <li><b>自由现金流</b>为何比净利润更重要</li>
+        <li>稀释效应(Dilution)与 EPS 陷阱</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span>
+      <div class="date">2026-06-20 · 第 1 天 · 1.1 市场结构</div>
+      <p><b>① 三大交易所——区别本质是「撮合机制」</b></p>
+      <ul style="margin:0 0 10px;padding-left:20px;color:var(--ink-soft);font-size:14px;line-height:1.9">
+        <li><b>NYSE</b>：实体大厅 + 单一指定做市商(DMM)，多为传统蓝筹</li>
+        <li><b>NASDAQ</b>：纯电子 + 多做市商竞争，科技股为主</li>
+        <li><b>AMEX</b>(现 NYSE American)：小盘股 + ETF，门槛最低</li>
+        <li>启示：上市地不影响能否买，但是「风险标签」；股价连续 30 个交易日 &lt;$1 有退市风险</li>
+      </ul>
+      <p><b>② 交易时段(美东)</b>：盘前 4:00–9:30 / 盘中 9:30–16:00 / 盘后 16:00–20:00。北京时间主战场≈夏令 21:30–次日 4:00、冬令 22:30–次日 5:00。</p>
+      <p><b>③ 成交的本质 = 买盘(Bid)与卖盘(Ask)的连续竞价撮合</b>，没有对手方就不成交。</p>
+      <ul style="margin:0 0 10px;padding-left:20px;color:var(--ink-soft);font-size:14px;line-height:1.9">
+        <li><b>限价单(Limit)</b>：自己挂价等人来成交(挂单方/maker，提供流动性)</li>
+        <li><b>市价单(Market)</b>：直接吃掉现有最优挂单(吃单方/taker，消耗流动性)</li>
+      </ul>
+      <p><b>④ 价差(Spread)</b>：最高买价与最低卖价之间的缝，是一买一卖的隐性成本。</p>
+      <p><b>⑤ 滑点(Slippage)</b>：预期成交价与实际成交价的差。成因——大单吃穿多层订单簿，或下单瞬间价格变动。<b>对策：用限价单、避开冷门票与低流动性时段。</b></p>
+      <p><b>⑥ 做市商(Market Maker)</b>：两边同时挂单赚价差、不赌方向、靠海量成交，是流动性来源。主要玩家：Citadel Securities(零售订单流最大)、Virtu、Jane Street(ETF 之王)、Susquehanna(SIG)、Two Sigma、Hudson River Trading。</p>
+      <p><b>⑦ PFOF 订单流支付</b>：零佣金券商把散户订单「卖」给 Citadel 等做市商换返佣——「免佣金」的成本其实藏在价差与订单流里。</p>
+      <p><b>⑧ 暗池(Dark Pool)</b>：机构匿名撮合大单、成交后才披露，避开冲击成本；占美股成交量 30%+，是散户信息不对称来源。</p>
+      <div class="callout"><span class="ttl">🛠 我的券商</span> 新加坡<b>盈立证券(uSMART)</b>支持美股盘前盘后：下单页用<b>限价单</b>并选择延长时段；具体入口以 App 为准，找不到问在线客服。</div>
+    </div>
+  </section>
+
+  <!-- ===== 第二章 ===== -->
+  <section id="ch2">
+    <div class="section-head">
+      <div class="ch-no">2</div><h2>证券品种：远不止「股票」</h2>
+      <span class="status todo">待学习</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">2.1</span> 普通股</h3>
+        <ul><li>投票权、股息权、清算优先级</li>
+        <li>A/B/C 类股(如 GOOGL vs GOOG)</li>
+        <li>双重股权结构与创始人控制权</li></ul></div>
+      <div class="card"><h3><span class="tag">2.2</span> 优先股 ⭐</h3>
+        <ul><li><b>STRC 即属此类</b>——Strategy 可变利率永续优先股</li>
+        <li>固定/浮动/可调利率；可赎回、可转换</li>
+        <li>面值与折价交易(Below Par)的风险</li>
+        <li>累积型 vs 非累积型股息</li></ul></div>
+      <div class="card"><h3><span class="tag">2.3</span> 可转换债券</h3>
+        <ul><li>转换比率、转换价格、转换溢价</li>
+        <li>可转债套利(Convertible Arbitrage)</li>
+        <li>Strategy 如何用零息可转债融资买 BTC</li></ul></div>
+      <div class="card"><h3><span class="tag">2.4</span> ETF</h3>
+        <ul><li>指数：SPY/QQQ/IWM/VTI；行业：XLK/XLF/ARKK</li>
+        <li>杠杆：TQQQ(3x)/SOXL(3x)、反向：SQQQ/SH</li>
+        <li>⚠ <b>波动率衰减</b>的致命陷阱</li>
+        <li>跟踪误差、费率、流动性</li></ul></div>
+      <div class="card"><h3><span class="tag">2.5</span> REITs</h3>
+        <ul><li>权益型 vs 抵押型</li>
+        <li>强制分红(90%+ 利润)</li>
+        <li>利率环境对 REITs 的影响</li></ul></div>
+      <div class="card"><h3><span class="tag">2.6</span> ADR / GDR</h3>
+        <ul><li>中概股 ADR 结构(阿里、拼多多)</li>
+        <li>不同级别 ADR 的区别</li>
+        <li>VIE 结构风险与退市风险</li></ul></div>
+    </div>
+    <div class="callout"><span class="ttl">🔗 关联</span> 你关注的 <b>STRC</b> 是理解 Strategy/MSTR 资本结构的钥匙，需先吃透本章优先股 + 可转债，再回到第九章。</div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span>
+      <p class="empty">尚未添加笔记。</p>
+    </div>
+  </section>
+
+  <!-- ===== 第三章 ===== -->
+  <section id="ch3">
+    <div class="section-head">
+      <div class="ch-no">3</div><h2>衍生品：杠杆与对冲的世界</h2>
+      <span class="status todo">待学习</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">3.1</span> 期权基础</h3>
+        <ul><li>Call / Put；四种基本头寸</li>
+        <li>内在价值 vs 时间价值</li>
+        <li>行权价、到期日、权利金</li></ul></div>
+      <div class="card"><h3><span class="tag">3.2</span> 希腊字母</h3>
+        <ul><li>Delta(价格敏感) / Gamma(Delta变化率)</li>
+        <li><b>Theta</b>：时间衰减——买方头号敌人</li>
+        <li>Vega(波动率)；IV vs HV</li></ul></div>
+      <div class="card"><h3><span class="tag">3.3</span> 期权策略进阶</h3>
+        <ul><li>备兑开仓(Covered Call)、保护性看跌</li>
+        <li>价差、跨式/宽跨式、铁蝶/铁鹰、日历价差</li>
+        <li><b>Wheel 策略</b>：卖Put→接股→卖Call 循环</li></ul></div>
+      <div class="card"><h3><span class="tag">3.4</span> 期货 & 权证/SPAC</h3>
+        <ul><li>股指期货 ES/NQ/YM；保证金与逐日盯市</li>
+        <li>升水(Contango) vs 贴水(Backwardation)</li>
+        <li>SPAC 结构与权证的投机价值/风险</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第四章 ===== -->
+  <section id="ch4">
+    <div class="section-head">
+      <div class="ch-no">4</div><h2>基本面分析</h2>
+      <span class="status todo">待学习</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">4.1</span> 财务报表深度阅读</h3>
+        <ul><li>10-K(年报) / 10-Q(季报) 怎么读</li>
+        <li>收入确认中的猫腻</li>
+        <li>现金流量表三大板块：经营/投资/融资</li>
+        <li>表外负债与特殊目的实体</li></ul></div>
+      <div class="card"><h3><span class="tag">4.2</span> 估值方法</h3>
+        <ul><li><b>DCF</b> 模型从零搭建</li>
+        <li>可比公司法、先行交易法</li>
+        <li>行业专属：SaaS用EV/Rev、银行用P/TBV、REITs用FFO</li></ul></div>
+      <div class="card"><h3><span class="tag">4.3</span> 财报季实战</h3>
+        <ul><li>EPS Beat/Miss 的市场反应规律</li>
+        <li><b>指引(Guidance)</b> 比实际业绩更重要</li>
+        <li>电话会语气分析；财报后 IV Crush</li></ul></div>
+      <div class="card"><h3><span class="tag">4.4</span> 行业分析框架</h3>
+        <ul><li>波特五力模型</li>
+        <li>TAM / SAM / SOM 市场规模评估</li>
+        <li>护城河：网络效应/转换成本/规模/品牌/专利</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第五章 ===== -->
+  <section id="ch5">
+    <div class="section-head">
+      <div class="ch-no">5</div><h2>技术分析</h2>
+      <span class="status todo">待学习</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">5.1</span> 价格行为</h3>
+        <ul><li>K线形态：锤子线/吞没/十字星/三兵</li>
+        <li>支撑位与阻力位的形成原理</li>
+        <li>趋势线、通道线、旗形整理</li></ul></div>
+      <div class="card"><h3><span class="tag">5.2</span> 常用指标</h3>
+        <ul><li>MA/EMA：金叉死叉的实际意义</li>
+        <li>RSI、MACD、布林带</li>
+        <li>成交量分析(Volume Profile)</li></ul></div>
+      <div class="card"><h3><span class="tag">5.3</span> 高阶技术分析</h3>
+        <ul><li>斐波那契回撤与延伸</li>
+        <li>艾略特波浪理论</li>
+        <li>市场结构、流动性、订单流、VWAP</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第六章 ===== -->
+  <section id="ch6">
+    <div class="section-head">
+      <div class="ch-no">6</div><h2>宏观经济与市场周期</h2>
+      <span class="status todo">待学习</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">6.1</span> 美联储与利率</h3>
+        <ul><li>联邦基金利率如何影响股市</li>
+        <li>加息 vs 降息周期的板块轮动</li>
+        <li>收益率曲线倒挂的预警意义；QT vs QE</li></ul></div>
+      <div class="card"><h3><span class="tag">6.2</span> 经济指标</h3>
+        <ul><li>非农(NFP)、CPI、PPI</li>
+        <li>GDP、PMI、消费者信心、零售销售</li>
+        <li>各数据公布时间与短期市场冲击</li></ul></div>
+      <div class="card"><h3><span class="tag">6.3</span> 市场周期与板块轮动</h3>
+        <ul><li>美林时钟模型</li>
+        <li>扩张期买什么、衰退期买什么</li>
+        <li>防御性 vs 周期性板块</li></ul></div>
+      <div class="card"><h3><span class="tag">6.4</span> 地缘政治与政策</h3>
+        <ul><li>关税/贸易战对供应链股的影响</li>
+        <li>制裁与出口管制(半导体/AI芯片)</li>
+        <li>大选周期效应</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第七章 ===== -->
+  <section id="ch7">
+    <div class="section-head">
+      <div class="ch-no">7</div><h2>风险管理与交易心理</h2>
+      <span class="status todo">待学习</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">7.1</span> 仓位管理</h3>
+        <ul><li>凯利公式的简化应用</li>
+        <li>单一持仓不超过总资金 X%</li>
+        <li>金字塔加仓 vs 平均成本法(DCA)</li></ul></div>
+      <div class="card"><h3><span class="tag">7.2</span> 止损与止盈</h3>
+        <ul><li>固定% / 技术位 / 追踪止损</li>
+        <li>风险回报比至少 1:2 的意义</li>
+        <li>移动止盈锁定利润</li></ul></div>
+      <div class="card"><h3><span class="tag">7.3</span> 交易心理</h3>
+        <ul><li>损失厌恶：死扛亏损、急卖盈利</li>
+        <li>确认偏误、FOMO 追高</li>
+        <li>交易日记：记录理由与复盘</li></ul></div>
+      <div class="card"><h3><span class="tag">7.4</span> 常见陷阱</h3>
+        <ul><li>「抄底」——别接下落的刀</li>
+        <li>过度交易与手续费磨损</li>
+        <li>杠杆波动率衰减；幸存者偏差</li></ul></div>
+    </div>
+    <div class="callout warn"><span class="ttl">⚠ 红线</span> <strong>「抄底」心态——不要试图接住下落的刀。</strong> 持有 TQQQ 一年可能跑输 QQQ。</div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第八章 ===== -->
+  <section id="ch8">
+    <div class="section-head">
+      <div class="ch-no">8</div><h2>进阶策略与工具</h2>
+      <span class="status todo">待学习</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">8.1</span> 量化与数据工具</h3>
+        <ul><li>免费源：Yahoo Finance、EDGAR、FRED</li>
+        <li>付费：Bloomberg、Refinitiv、FactSet</li>
+        <li>Python：yfinance、pandas、backtrader</li></ul></div>
+      <div class="card"><h3><span class="tag">8.2</span> 另类投资与对冲</h3>
+        <ul><li>做空机制与逼空风险</li>
+        <li>配对交易(Pairs Trading)</li>
+        <li>波动率交易：VIX 期货与期权</li></ul></div>
+      <div class="card"><h3><span class="tag">8.3</span> 事件驱动策略</h3>
+        <ul><li>并购套利(Merger Arbitrage)</li>
+        <li>财报前后期权策略</li>
+        <li>回购与内部人交易信号；拆股/退市/指数调整机会</li></ul></div>
+    </div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 第九章 ===== -->
+  <section id="ch9">
+    <div class="section-head">
+      <div class="ch-no">9</div><h2>特殊主题</h2>
+      <span class="status todo">待学习</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3><span class="tag">9.1</span> 加密货币相关股票 ⭐</h3>
+        <ul><li><b>Strategy/MSTR</b> 资本结构全景：普通股/优先股(STRC)/可转债</li>
+        <li>BTC ETF(IBIT/FBTC) vs 直接持有 vs 矿企股</li>
+        <li>杠杆 BTC ETF(MSTX/MSTU) 的波动率衰减</li>
+        <li>Coinbase(COIN) 的特殊估值逻辑</li></ul></div>
+      <div class="card"><h3><span class="tag">9.2</span> AI 与科技股</h3>
+        <ul><li>芯片产业链：NVIDIA/AMD/TSMC/ASML</li>
+        <li>云计算三巨头：AWS/Azure/GCP</li>
+        <li>AI 应用层的投资逻辑</li></ul></div>
+      <div class="card"><h3><span class="tag">9.3</span> 中概股</h3>
+        <ul><li>VIE 结构风险</li>
+        <li>ADR 退市/转板影响</li>
+        <li>港股通 vs 直接买 ADR 的利弊</li></ul></div>
+    </div>
+    <div class="callout"><span class="ttl">🔗 关联</span> 本章与<b>加密货币进阶投资</b>笔记互为补充：MSTR/COIN 是「传统券商买得到的加密敞口」，链上部分见加密笔记。</div>
+    <div class="note-block"><span class="note-tag">📝 我的学习笔记</span><p class="empty">尚未添加笔记。</p></div>
+  </section>
+
+  <!-- ===== 学习建议 ===== -->
+  <section id="tips">
+    <div class="section-head"><div class="ch-no">★</div><h2>六条学习铁律</h2></div>
+    <div class="principles">
+      <div class="principle"><div class="pn">01</div><div><h4>不要急着实战</h4><p>先用模拟账户(Paper Trading)练习至少 3 个月。</p></div></div>
+      <div class="principle"><div class="pn">02</div><div><h4>从 ETF 开始</h4><p>买 SPY/QQQ 比挑个股安全得多，先感受市场节奏。</p></div></div>
+      <div class="principle"><div class="pn">03</div><div><h4>每天读一份 10-K</h4><p>坚持一个月，你就超过 90% 的散户。</p></div></div>
+      <div class="principle"><div class="pn">04</div><div><h4>警惕「大师」</h4><p>任何人说「稳赚」「包赚」的都是骗子。</p></div></div>
+      <div class="principle"><div class="pn">05</div><div><h4>控制仓位</h4><p>永远不要用你输不起的钱去投资。</p></div></div>
+      <div class="principle"><div class="pn">06</div><div><h4>保持耐心</h4><p>市场保持非理性的时间，可能比你保持偿付能力的时间更长。</p></div></div>
+    </div>
+    <div class="disclaimer">⚠ 本文档仅供个人学习参考，不构成任何投资建议。投资有风险，入市需谨慎。</div>
+  </section>
+
+  <div class="foot">📈 美股进阶投资学习笔记 · 收录于「个人系统搭建 / 2-投资」<br>每次学习后由 Claude 持续追加内容</div>
+
+</div>
+</body>
+</html>

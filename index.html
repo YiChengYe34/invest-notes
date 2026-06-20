@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>进阶投资学习中心</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .entries { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; margin-top:-40px; position:relative; z-index:2; }
+  .entry { display:block; text-decoration:none; color:inherit; background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow-lg); overflow:hidden; transition:transform .15s, box-shadow .15s; }
+  .entry:hover { transform:translateY(-5px); box-shadow:0 20px 50px rgba(20,30,60,.16); }
+  .entry .top { padding:32px 28px; color:#fff; }
+  .entry.stock .top { background:linear-gradient(135deg,#e63950,#ff7a59); }
+  .entry.crypto .top { background:linear-gradient(135deg,#7c4dff,#4dc9ff); }
+  .entry .top .ico { font-size:38px; }
+  .entry .top h2 { margin:12px 0 4px; font-size:22px; }
+  .entry .top p { margin:0; opacity:.9; font-size:14px; }
+  .entry .body { padding:20px 28px; }
+  .entry .body .chs { font-size:13px; color:var(--ink-soft); line-height:1.9; }
+  .entry .body .go { margin-top:14px; font-weight:700; color:var(--accent); font-size:14px; }
+  .entry.stock .body .go { color:#e63950; }
+  .entry.crypto .body .go { color:#7c4dff; }
+  @media(max-width:720px){ .entries{grid-template-columns:1fr;} }
+</style>
+</head>
+<body class="theme-stock">
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <span class="eyebrow">Personal Knowledge Base</span>
+    <h1>进阶投资学习中心</h1>
+    <p class="sub">美股 × 加密货币 · 系统性进阶笔记库</p>
+    <div class="meta">收录于「个人系统搭建 / 2-投资」 · 持续更新</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="entries">
+    <a class="entry stock" href="美股进阶投资.html">
+      <div class="top"><div class="ico">📈</div><h2>美股进阶投资</h2><p>从买卖股票到真正理解市场</p></div>
+      <div class="body">
+        <div class="chs">9 章 · 基础框架 / 证券品种 / 衍生品 / 基本面 / 技术分析 / 宏观周期 / 风险心理 / 进阶策略 / 特殊主题</div>
+        <div class="go">进入学习 →</div>
+      </div>
+    </a>
+    <a class="entry crypto" href="加密货币进阶投资.html">
+      <div class="top"><div class="ico">🪙</div><h2>Web3 & 加密货币</h2><p>从链上操作到 DeFi 投资</p></div>
+      <div class="body">
+        <div class="chs">9 章 · 区块链原理 / 代币经济学 / DeFi 深潜 / 链上分析 / 多链 L2 / 前沿叙事 / 安全风控 / 投资组合 / 30天路线</div>
+        <div class="go">进入学习 →</div>
+      </div>
+    </a>
+  </div>
+  <div class="disclaimer">⚠ 本知识库仅供个人学习参考，不构成任何投资建议。投资有风险，入市需谨慎。</div>
+  <div class="foot">💡 学习方式：每次学到新内容，直接告诉 Claude「往美股/加密笔记里加 XXX」，我会追加到对应章节的「📝 我的学习笔记」区，并更新进度。</div>
+</div>
+</body>
+</html>
